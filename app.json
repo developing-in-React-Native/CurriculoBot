@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "CurriculoBot - Assistente IA",
+    "slug": "curriculo-bot-app-funcionando-principal",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.estevam5s.curriculobotapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Este aplicativo precisa de acesso à câmera para capturar imagens de currículos e processá-las com IA.",
+        "NSPhotoLibraryUsageDescription": "Este aplicativo precisa de acesso à galeria de fotos para selecionar imagens de currículos."
+      }
+    },
+    "android": {
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "buildToolsVersion": "34.0.0",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#2E7D32"
+      },
+      "package": "com.estevam5s.curriculobotappfuncionandoprincipal",
+      "versionCode": 3,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Este aplicativo precisa de acesso às fotos para selecionar imagens de currículos.",
+          "cameraPermission": "Este aplicativo precisa de acesso à câmera para capturar imagens de currículos."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4734c66e-ac27-4c9e-a561-f37a8d27cc4a"
+      }
+    },
+    "owner": "estevam5s"
+  }
+}

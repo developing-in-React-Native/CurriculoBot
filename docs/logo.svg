@@ -1,0 +1,125 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradientes -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00BCD4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3F51B5;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="robotGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00BCD4;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="glowEffect" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Sombras -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="4" result="offset"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge> 
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#primaryGradient)" filter="url(#dropShadow)"/>
+  <circle cx="100" cy="100" r="95" fill="url(#glowEffect)"/>
+  
+  <!-- Robot Head -->
+  <g transform="translate(100, 80)">
+    <!-- Main Head -->
+    <rect x="-25" y="-15" width="50" height="40" rx="8" ry="8" fill="url(#robotGradient)" filter="url(#dropShadow)"/>
+    
+    <!-- Eyes -->
+    <circle cx="-12" cy="-3" r="4" fill="#FFFFFF"/>
+    <circle cx="12" cy="-3" r="4" fill="#FFFFFF"/>
+    <circle cx="-12" cy="-3" r="2" fill="#263238"/>
+    <circle cx="12" cy="-3" r="2" fill="#263238"/>
+    
+    <!-- Eye Glow -->
+    <circle cx="-12" cy="-3" r="1" fill="#00BCD4" opacity="0.8"/>
+    <circle cx="12" cy="-3" r="1" fill="#00BCD4" opacity="0.8"/>
+    
+    <!-- Mouth -->
+    <rect x="-8" y="8" width="16" height="3" rx="1.5" fill="#263238"/>
+    <rect x="-6" y="9" width="2" height="1" fill="#4CAF50"/>
+    <rect x="-2" y="9" width="2" height="1" fill="#4CAF50"/>
+    <rect x="2" y="9" width="2" height="1" fill="#4CAF50"/>
+    
+    <!-- Antenas -->
+    <line x1="-20" y1="-15" x2="-15" y2="-25" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="-15" x2="15" y2="-25" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-15" cy="-25" r="2" fill="#FFC107"/>
+    <circle cx="15" cy="-25" r="2" fill="#FFC107"/>
+  </g>
+  
+  <!-- Document/CV Icon -->
+  <g transform="translate(100, 130)">
+    <!-- Document Background -->
+    <rect x="-20" y="-15" width="40" height="30" rx="3" ry="3" fill="#FFFFFF" filter="url(#dropShadow)"/>
+    
+    <!-- Document Lines -->
+    <line x1="-15" y1="-8" x2="15" y2="-8" stroke="#00BCD4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-15" y1="-3" x2="10" y2="-3" stroke="#757575" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="-15" y1="2" x2="15" y2="2" stroke="#757575" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="-15" y1="7" x2="5" y2="7" stroke="#757575" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Checkmark -->
+    <g transform="translate(12, 5)">
+      <circle r="5" fill="#4CAF50"/>
+      <path d="M-2,-1 L0,1 L3,-2" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  
+  <!-- AI Brain/Circuit Pattern -->
+  <g transform="translate(100, 100)" opacity="0.15">
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#FFFFFF" stroke-width="0.5"/>
+    
+    <!-- Circuit nodes -->
+    <circle cx="-25" cy="-25" r="1.5" fill="#FFFFFF"/>
+    <circle cx="25" cy="-25" r="1.5" fill="#FFFFFF"/>
+    <circle cx="-25" cy="25" r="1.5" fill="#FFFFFF"/>
+    <circle cx="25" cy="25" r="1.5" fill="#FFFFFF"/>
+    
+    <!-- Connecting lines -->
+    <line x1="-25" y1="-25" x2="25" y2="25" stroke="#FFFFFF" stroke-width="0.5"/>
+    <line x1="25" y1="-25" x2="-25" y2="25" stroke="#FFFFFF" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Text Elements (Optional - can be removed for icon-only version) -->
+  <!-- Brand Name -->
+  <text x="100" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#263238">
+    CURRICULO
+  </text>
+  <text x="100" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="normal" fill="#00BCD4">
+    BOT
+  </text>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.6">
+    <!-- Floating particles -->
+    <circle cx="40" cy="60" r="1.5" fill="#FFC107">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="70" r="1" fill="#4CAF50">
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="50" cy="140" r="1" fill="#FF5722">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="130" r="1.5" fill="#9C27B0">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
